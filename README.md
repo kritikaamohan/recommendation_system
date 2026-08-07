@@ -39,11 +39,12 @@ predictive inputs.
    returns ranked recommendations.
 
 ## Project Structure
+```bash
 content-recommendation-system/
 ├── recommendation_system.ipynb # Full notebook: data prep, models, experiments
 ├── requirements.txt
 └── README.md
-
+```
 ## Setup
 
 ```bash
