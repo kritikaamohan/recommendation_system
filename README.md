@@ -41,6 +41,7 @@ predictive inputs.
 ## Project Structure
 ```bash
 content-recommendation-system/
+├── netflix_content.csv  #dataset available on kaggle
 ├── recommendation_system.ipynb # Full notebook: data prep, models, experiments
 ├── requirements.txt
 └── README.md
